@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#05060f;color:#e6e8f5}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.09);backdrop-filter:blur(14px)}
+.grad{background:linear-gradient(120deg,#8b5cf6,#3b82f6 55%,#22d3ee)}
+.grad-text{background:linear-gradient(120deg,#c4b5fd,#93c5fd 55%,#67e8f9);-webkit-background-clip:text;color:transparent}
+@keyframes scan{0%{left:0}100%{left:100%}}
+.scan{animation:scan 5s linear infinite}
+@media (prefers-reduced-motion:reduce){.scan{animation:none}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid #22d3ee;outline-offset:2px}
